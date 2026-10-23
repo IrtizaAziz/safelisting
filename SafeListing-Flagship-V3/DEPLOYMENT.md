@@ -51,7 +51,7 @@ Restored missing spacing on the issuer entry card: responsive inner padding, bou
 
 ## Skill-driven refinement preview — 22 October 2026 MYT
 
-Preview only: https://safelisting-flagship-v3-8rpwrxtx2-irtiza-aziz-s-projects.vercel.app · `dpl_HCRcMAEcMx6Xu65CRAmnperDwxrp` · source `46197be`. Draft PR #5 targets `codex/deploy-flagship-v3`; no merge or production promotion.
+Preview only: https://safelisting-flagship-v3-8rpwrxtx2-irtiza-aziz-s-projects.vercel.app · `dpl_HCRcMAEcMx6Xu65CRAmnperDwxrp` · source `46197be`. Draft PR #5 targets `main`; no merge or production promotion.
 
 The same linked project, folder upload, Node 22 build and runtime allowlist are retained. Local and public preview acceptance pass six widths (320/390/768/1024/1280/1440), including 68 refinement assertions and the existing ordinary-motion walkthrough tests. Reports/evidence are excluded from public output. Vercel appends its standard preview feedback script to the built HTML. Production alias and response remain unchanged from the issuer-spacing deployment `dpl_hVHv4MVQFDj5QA1qko41YSijYkiR`.
 

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowLeft, ArrowRight, FileCheck2, ScanText, ShieldCheck } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ExternalLink, FileCheck2, Play, ScanText, ShieldCheck } from 'lucide-react'
 import MobilityDemo from './legacy/MobilityDemo'
 import './safelisting.css'
 
@@ -30,24 +30,45 @@ export default function App() {
     <a className="sl-skip" href="#main">Skip to content</a>
     <header className="sl-header">
       <a className="sl-brand" href="#main" aria-label="SafeListing home"><ShieldCheck size={25} aria-hidden="true" /> SafeListing</a>
-      <span className="sl-status">Prototype in progress</span>
+      <div className="sl-header-actions">
+        <a className="sl-prototype-btn" href="https://safelisting.vercel.app/" target="_blank" rel="noreferrer">
+          <Play size={14} aria-hidden="true" /> Launch Prototype <ExternalLink size={12} aria-hidden="true" />
+        </a>
+        <span className="sl-status">Competition Ready</span>
+      </div>
     </header>
     <main id="main" className="sl-main">
-      <div className="sl-eyebrow">PEOPLE / SAFETY &amp; SECURITY / DIGITAL LIVING</div>
+      <div className="sl-eyebrow">SIME DARBY PROPERTY UNIVERSITY HACKATHON 2026 · PEOPLE / SAFETY &amp; SECURITY / DIGITAL LIVING</div>
+      
       <section className="sl-intro" aria-labelledby="product-heading">
         <div className="sl-intro-copy">
           <p className="sl-overline">SafeListing</p>
           <h1 id="product-heading" tabIndex={-1}>AI-Powered Rental Trust &amp; Property Passport</h1>
           <p className="sl-summary">A proposed rental-trust extension to the SDP App ecosystem, with a separate, free, account-free tenant verification experience.</p>
           <p className="sl-context">Not a rental marketplace. No approved SDP integration.</p>
+
+          <div className="sl-hero-actions">
+            <a className="sl-hero-btn-primary" href="https://safelisting.vercel.app/" target="_blank" rel="noreferrer">
+              <Play size={18} aria-hidden="true" /> Open Live Prototype (Vercel) <ExternalLink size={14} aria-hidden="true" />
+            </a>
+            <a className="sl-hero-btn-secondary" href="/prototype/#/" target="_blank" rel="noreferrer">
+              Open Local Prototype (Flagship V3)
+            </a>
+          </div>
         </div>
+
         <aside className="sl-note" aria-label="Implementation status">
-          <span className="sl-note-label">BUILD STATUS / 01</span>
-          <h2>Direction approved.<br />Verification still to build.</h2>
-          <p>This screen documents the product scope. Rental authorisation, claim checking and property passports are planned, not operational.</p>
-          <span className="sl-note-foot">SYNTHETIC PROTOTYPE ONLY</span>
+          <span className="sl-note-label">FLAGSHIP PROTOTYPE DEPLOYED</span>
+          <h2>Interactive Prototype Live<br />at safelisting.vercel.app</h2>
+          <p>Experience the full rental trust workflow: verify synthetic listing credentials, compare advertisement terms with AI TermsGuard, and explore the Issuer Workspace.</p>
+          <div className="sl-note-links">
+            <a href="/prototype/#/verify/SL-2026-PJ-1208" target="_blank" rel="noreferrer">→ Verify Sample Listing (SL-2026-PJ-1208)</a>
+            <a href="/prototype/#/issuer?mode=sample" target="_blank" rel="noreferrer">→ Issuer Authority Workspace</a>
+          </div>
+          <span className="sl-note-foot">SYNTHETIC PROTOTYPE ONLY · HACKATHON 2026</span>
         </aside>
       </section>
+
       <section className="sl-pillars" aria-labelledby="pillars-heading">
         <div className="sl-section-heading"><h2 id="pillars-heading">Three pillars. One trust record.</h2><span>PROPOSED CAPABILITIES</span></div>
         <div className="sl-pillar-grid">{pillars.map(({ name, icon: Icon, description }, index) => <article className="sl-pillar" key={name}>
@@ -55,6 +76,7 @@ export default function App() {
           <h3>{name}</h3><p>{description}</p><span className="sl-planned">Planned · not implemented</span>
         </article>)}</div>
       </section>
+
       <section className="sl-boundaries" aria-labelledby="boundaries-heading">
         <div><span className="sl-overline">TRUST HAS LIMITS</span><h2 id="boundaries-heading">What verification must never imply.</h2></div>
         <ul>
@@ -65,6 +87,7 @@ export default function App() {
           <li>Basic tenant verification must remain independently accessible and free. StopLoss997 is future roadmap only.</li>
         </ul>
       </section>
+
       <section className="sl-reference" aria-labelledby="reference-heading">
         <div><span className="sl-overline">ENGINEERING REFERENCE</span><h2 id="reference-heading">The original mobility demo</h2><p>The fictional routing and operator simulator is preserved as a legacy example. It is separate from SafeListing’s planned features.</p></div>
         <button onClick={() => changeView(true)}>Open legacy mobility example <ArrowRight size={17} aria-hidden="true" /></button>

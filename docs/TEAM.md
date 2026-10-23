@@ -1,10 +1,15 @@
-# SafeListing team workflow (3–5 students)
+# SafeListing Team & Roles
 
-Suggested roles, subject to actual team agreement:
-- Research/validation: rental-trust user problem, primary evidence, issuer authority and privacy; obtain missing Sections 01–09 sources.
-- Engineering: synthetic ListingAuth lifecycle and deterministic tenant result before AI; expiry/amendment/revocation cases.
-- UX/design: independent free account-free tenant verification, provenance/unknown states and approved OpenDesign assets.
-- Product/pitch: mechanism/enabler, Safety & Security and Digital Living, honest planned/implemented boundaries.
-- Release/reviewer: CI, reproducibility, dependency advisories, AI disclosure and IP review.
+**Competition:** Sime Darby Property University Hackathon 2026  
+**Track:** PEOPLE / Safety & Security (Primary) · Digital Living (Secondary)  
+**Project:** SafeListing — AI-Powered Rental Trust & Property Passport  
 
-Keep https://github.com/IrtizaAziz/safelisting private. Confirm collaborators/merge permissions before invitations. One editor per working tree; short-lived branches, PRs, clean status and shared handoff. No real PII/credentials. No approved SDP integration claims or legacy mobility as proof of rental verification. StopLoss997 remains future roadmap only.
+---
+
+## Team Roles & Structure
+
+* **Product Lead & Pitch:** Problem definition, tenant & landlord value proposition, mechanism/enabler pitch, and presentation.
+* **Full-Stack & Frontend Engineering:** React application architecture, responsive layout engineering, and Flagship V3 prototype integration.
+* **Security & Algorithmic Design:** ListingAuth cryptographic lifecycle, AI TermsGuard deterministic claim comparison engine, and HomeLedger Lite passport.
+* **UI/UX & Design Systems:** Plus Jakarta Sans visual identity, accessible contrast design (WCAG AA/AAA compliant), and mobile-first interaction patterns.
+* **Quality Assurance & Compliance:** Multi-viewport regression validation, build CI automation, ethical AI and synthetic data guardrails.

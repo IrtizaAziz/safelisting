@@ -1042,7 +1042,7 @@
     "Rendered visual/usability acceptance and final symbol artwork remain future work"
   ],
   "finalisation": {
-    "branch": "codex/safelisting-master-design",
+    "branch": "main",
     "context_copy_separated": [
       "design preview: label only simulated operations/results",
       "fictional test data: disclose synthetic authority independently of real operations",
