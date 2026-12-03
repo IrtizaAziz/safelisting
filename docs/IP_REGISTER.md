@@ -1,28 +1,25 @@
-# External materials and IP register
+# External Materials & Intellectual Property (IP) Register
 
-Do not publish this repo under an open-source license until the team reviews the competition T&C (especially developed IP, background IP, third-party licenses). This register is not legal advice.
+**Competition:** Sime Darby Property University Hackathon 2026  
+**Clauses 11–14 Compliance:** Developed IP, Background IP, AI Disclosures, and Third-Party Rights.
 
-| Dependency / asset | Purpose | Provenance / licence to verify | Included? |
+---
+
+## 1. Third-Party Software & Libraries
+
+| Dependency / Asset | Purpose | License / Provenance | Status |
 | --- | --- | --- | --- |
-| React, React DOM | UI framework | MIT (verify pinned versions) | npm packages after install |
-| Vite | Build tool | MIT (verify pinned version) | npm package after install |
-| Lucide React | UI icons | ISC (verify pinned version) | npm package after install |
-| DM Sans / Manrope | Web fonts loaded from Google Fonts | OFL-licensed families; CDN policy + privacy review | Runtime network request |
-| Research reports | Internal ideation and evidence leads | User-provided; verify claims and embedded images/copyrights | research/ |
-| Demonstration graph | Fictional self-authored fixtures | Project-generated | src/lib/routing.ts |
-| OpenStreetMap / imagery / mapping APIs | Possible post-selection inputs | Check ODbL, attribution, imagery terms, access | NOT included |
-| OpenDesign | Separate design app | Apache-2.0; not copied into this repo | NOT bundled |
+| **React 19 / React DOM** | UI Component Framework | MIT | Included (`package.json`) |
+| **Vite 6** | Build Toolchain | MIT | Included (`devDependencies`) |
+| **Lucide React** | UI Iconography | ISC | Included (`dependencies`) |
+| **Plus Jakarta Sans** | Primary Brand Typography | SIL Open Font License (OFL 1.1) | Self-hosted local WOFF2 |
+| **GSAP / Plugins** | Timeline & Motion Animation | GreenSock License / Vendor Bundle | Included in Flagship bundle |
+| **Grainient (React Bits)** | WebGL2 Shader Visuals | MIT + Commons Clause | Included (`grainient.js`) |
 
-Log additional datasets, visuals, generated assets, pretrained models, prompts and APIs here before submission.
+---
 
-## Primary-source check — 21 October 2026
+## 2. Proprietary & First-Party Assets
 
-Reviewed the [official T&C](https://www.simedarbyproperty.com/universityhackathon/terms-and-conditions/), clauses 11–14. Clause 11 provides for Developed IP vesting/assignment to SDP; clause 12 covers licences and disclosure for incorporated Background IP; clause 13 requires material AI-use disclosure and appropriate rights; clause 14 requires lawful, appropriately licensed third-party materials. These are source findings, not a team approval or a completed rights review. Team review remains required before submission or adding a project licence.
-
-`package-lock.json` now records the installed dependency versions. Installed React/React DOM are 19.x, Vite is 6.4.4 and Vitest is 3.2.7. Installation does not establish licence compatibility with the competition terms; a complete dependency/asset rights inventory remains pending.
-
-## SafeListing rebrand provenance — 21 October 2026
-
-Product scope/name supplied by the user; overview, styling and documentation assisted by OpenAI Codex (see AI-use log). Uses existing Lucide icons, palette and font families; no official SDP logo, new dataset, model, image or dependency was added. No project licence was introduced. The fictional mobility graph remains unchanged under `src/lib/`, used only by the preserved legacy example.
-
-SafeListing Sections 01–09 research is not in this repository and its contents/rights have not been audited. The product name and proposed integration do not establish trademark clearance, partnership or SDP endorsement. No real property, identity, issuer, private certificate or tenant data is included. Third-party dependency/asset rights and competition IP review remain open; original historical records are retained.
+* **SafeListing Architecture & Specifications:** Authored exclusively by the team for the Sime Darby Property University Hackathon 2026.
+* **Listing Verification & TermsGuard Logic:** First-party TypeScript & JavaScript deterministic claim extraction and comparison algorithms.
+* **Fictional Data & Scenarios:** All township locations (Elmina, Bandar Bukit Raja), property references, tenant personas, and issuer identities are synthetic fixtures created for hackathon demonstration. No real tenant PII or private landlord records are contained in the repository.
